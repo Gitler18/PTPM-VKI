@@ -1,0 +1,48 @@
+# Python специфичное
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+log.txt
+
+# Секреты и переменные окружения
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Зависимости и сборки
+node_modules/
+dist/
+build/
+out/
+target/
+
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+*.cache
+*.swp
+*.swo
+*~
+
+# Файлы операционных систем
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Настройки IDE и редакторов
+.idea/
+.vscode/
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
